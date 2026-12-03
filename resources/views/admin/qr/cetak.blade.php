@@ -12,6 +12,6 @@
         <li>2. Scan QR ini dari halaman status izin Anda.</li>
         <li>3. Status berubah menjadi <strong>DIIZINKAN</strong> — silakan masuk kelas.</li>
     </ol>
-    <p class="text-xs text-slate-400 mt-6 break-all">{{ $qr->url() }}</p>
-    <button onclick="window.print()" class="no-print mt-6 bg-blue-700 text-white px-6 py-3 rounded-lg">🖨️ Cetak</button>
+    <p class="text-xs text-slate-600 mt-6 break-all">{{ $qr->url() }}</p>
+    <button onclick="window.print()" class="no-print mt-6 bg-blue-700 text-white px-6 py-3 rounded-lg">Cetak</button>
 </body></html>

@@ -13,5 +13,5 @@
         <label class="flex items-center gap-2 text-sm"><input type="checkbox" name="remember" value="1"> Ingat saya</label>
         <button class="w-full bg-blue-700 hover:bg-blue-800 text-white font-semibold py-3 rounded-lg">Masuk</button>
     </form>
-    <p class="text-xs text-slate-400 mt-4 text-center"><a class="underline" href="{{ route('izin.create') }}">Kembali ke form siswa</a></p>
+    <p class="text-xs text-slate-600 mt-4 text-center"><a class="underline" href="{{ route('izin.create') }}">Kembali ke form siswa</a></p>
 </div></body></html>

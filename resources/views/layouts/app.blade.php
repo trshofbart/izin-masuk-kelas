@@ -36,7 +36,7 @@
                 <h1 class="font-bold text-lg leading-tight">Izin Masuk Kelas</h1>
                 <p class="text-blue-100 text-sm leading-tight">SMKN 5 Surakarta</p>
             </div>
-            <a href="{{ route('izin.create') }}" class="ml-auto text-sm bg-blue-800 hover:bg-blue-900 px-3 py-2 rounded-lg">Form Baru</a>
+            <a href="{{ route('izin.create') }}" class="ml-auto text-sm bg-blue-800 hover:bg-blue-900 px-3 py-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Form Baru</a>
         </div>
     </header>
     <main class="max-w-2xl mx-auto px-4 py-6">
@@ -53,8 +53,8 @@
         @endif
         @yield('content')
     </main>
-    <footer class="max-w-2xl mx-auto px-4 pb-8 text-center text-xs text-slate-500">
-        SMKN 5 Surakarta &middot; Izin masuk kelas berlaku setelah scan QR di lobi berhasil. &middot; <a class="underline" href="{{ route('admin.login') }}">Login Admin</a>
+    <footer class="max-w-2xl mx-auto px-4 pb-8 text-center text-xs text-slate-600">
+        SMKN 5 Surakarta &middot; Izin masuk kelas berlaku setelah scan QR di lobi berhasil. &middot; <a class="underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded" href="{{ route('admin.login') }}">Login Admin</a>
     </footer>
 </body>
 </html>
